@@ -93,3 +93,17 @@ Logistic Regression relies heavily on a small set of linear features, including 
 Both models struggle with high-income individuals who do not follow typical demographic or employment patterns.
 
 Explainability reveals that these failures are structured, indicating opportunities for model improvement and bias mitigation.
+
+Future Work
+
+Extend analysis to false positives
+
+Apply explainability techniques to deep learning models
+
+Incorporate fairness and bias metrics
+
+Explore strategies to reduce systematic model failures
+
+Conclusion
+
+This project demonstrates that explainable AI can be used not only to interpret model predictions, but also to understand why models fail. By shifting focus from accuracy to failure analysis, we gain deeper insights into model behavior and build a foundation for more reliable and trustworthy AI systems.
