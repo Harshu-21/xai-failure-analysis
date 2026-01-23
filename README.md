@@ -1,7 +1,7 @@
 # xai-failure-analysis
 
 Explainable AI–Driven Failure Analysis of Machine Learning Models
-Overview
+# Overview
 
 Most machine learning projects focus on improving accuracy, but accuracy alone does not tell us how or why a model makes mistakes. In real-world systems, understanding model failures is often more important than improving overall performance.
 
@@ -9,7 +9,7 @@ In this project, I take a failure-centric approach to machine learning. Instead 
 
 The goal is to show that model errors are systematic and interpretable, not random.
 
-Objectives
+🧾Objectives
 
 Train machine learning models on a real-world dataset
 
@@ -21,7 +21,7 @@ Compare linear and non-linear models from a failure perspective
 
 Demonstrate the importance of explainability beyond accuracy metrics
 
-Dataset
+🗂️ Dataset
 
 UCI Adult Income Dataset
 
@@ -39,8 +39,8 @@ After preprocessing:
 
 Dataset includes demographic, education, occupation, and employment-related attributes
 
-Models Used
-Logistic Regression
+📈Models Used
+<Logistic Regression >
 
 Linear and highly interpretable
 
@@ -48,7 +48,7 @@ Relies on a small number of dominant features
 
 Tends to make conservative predictions
 
-Random Forest
+<Random Forest >
 
 Non-linear, tree-based ensemble model
 
@@ -56,7 +56,7 @@ Captures complex feature interactions
 
 More flexible but still prone to structured failures
 
-Failure Case Definition
+❌Failure Case Definition
 
 This project focuses on false negatives:
 
@@ -64,7 +64,7 @@ Individuals who actually earn more than $50K but are predicted by the model as e
 
 These errors are critical because they represent systematic underestimation, especially for individuals with non-traditional income patterns.
 
-Explainability Approach
+📉Explainability Approach
 
 SHAP (SHapley Additive exPlanations) is used to explain model behavior
 
@@ -84,7 +84,7 @@ Variability across failure cases
 
 Rather than explaining the entire dataset, explanations are intentionally focused on failure subsets to highlight meaningful patterns.
 
-Key Observations
+📈Key Observations
 
 Random Forest failures are driven by non-linear interactions between features such as marital status, age, occupation, capital gain, and working hours.
 
@@ -94,16 +94,20 @@ Both models struggle with high-income individuals who do not follow typical demo
 
 Explainability reveals that these failures are structured, indicating opportunities for model improvement and bias mitigation.
 
-Future Work
+🚀 Future Work
 
-Extend analysis to false positives
+Extend the analysis to false positives
 
-Apply explainability techniques to deep learning models
+Apply explainability methods to deep learning models
 
 Incorporate fairness and bias metrics
 
 Explore strategies to reduce systematic model failures
 
-Conclusion
+🧾 Conclusion
 
-This project demonstrates that explainable AI can be used not only to interpret model predictions, but also to understand why models fail. By shifting focus from accuracy to failure analysis, we gain deeper insights into model behavior and build a foundation for more reliable and trustworthy AI systems.
+This project demonstrates that explainable AI can be used not only to interpret model predictions, but also to understand why models fail. By shifting focus from accuracy to failure analysis, we gain deeper insights into model behavior and move closer to building reliable, transparent, and trustworthy AI systems.
+
+✍️ Final Note
+
+This project was intentionally designed to emphasize reasoning, interpretability, and failure analysis, rather than leaderboard-style performance. The goal is to reflect real-world ML thinking, where understanding mistakes is often more valuable than achieving marginal accuracy gains.
